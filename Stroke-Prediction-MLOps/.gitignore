@@ -1,0 +1,25 @@
+# Local environments and IDE state
+.venv/
+env/
+.vs/
+__pycache__/
+*.py[cod]
+
+# Keep project directories visible, but never commit local data or generated output
+/data/*
+!/data/.gitkeep
+/artifacts/*
+!/artifacts/.gitkeep
+!/artifacts/eval/
+/artifacts/eval/*
+!/artifacts/eval/.gitkeep
+!/artifacts/preprocessing/
+/artifacts/preprocessing/*
+!/artifacts/preprocessing/.gitkeep
+/models/*
+!/models/.gitkeep
+
+# Local secrets
+.env
+.env.*
+!.env.example

@@ -22,23 +22,19 @@ The selected baseline is Logistic Regression with class weighting. A Random Fore
 ## 3. Repository layout
 
 ```text
-MLOps System/
-├── config/
-│   └── config.py
-├── data/                         # Supply an authorized dataset locally
-├── artifacts/                    # Generated locally; not committed
-├── models/                       # Generated locally; not committed
-├── scripts/
-│   ├── ingest_data.py
-│   ├── preprocess_data.py
-│   ├── train.py
-│   ├── inference_api.py
-│   ├── predict_batch.py
-│   └── monitoring.py
-├── requirements.txt
-├── Dockerfile
-├── .dockerignore
-└── README.md
+ML-Projects/
+└── Stroke-Prediction-MLOps/
+    ├── README.md
+    ├── requirements.txt
+    ├── Dockerfile
+    ├── .dockerignore
+    ├── .gitignore
+    ├── config/
+    ├── data/                     # Supply an authorized dataset locally
+    ├── models/                   # Generated locally; not committed
+    ├── artifacts/                # Generated locally; not committed
+    ├── scripts/
+    └── services/
 ```
 
 Patient-level datasets, prediction logs, model binaries, evaluation artifacts, virtual environments, and IDE state are excluded from this public repository. Obtain an authorized dataset and train the model locally before running inference. Do not commit patient data or generated prediction logs.
