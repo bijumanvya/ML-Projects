@@ -1,0 +1,16 @@
+# Local environments and IDE state
+.venv/
+env/
+.vs/
+__pycache__/
+*.py[cod]
+
+# Patient data, generated predictions, and monitoring artifacts
+/data/
+/artifacts/
+/models/*.joblib
+
+# Local secrets
+.env
+.env.*
+!.env.example
